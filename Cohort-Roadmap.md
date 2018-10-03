@@ -33,7 +33,7 @@
 <tr>
 <td align="left"></td>
 <td align="left">PM</td>
-<td align="left">Guidance in #chingu-news &amp; PMRoK Wiki</td>
+<td align="left">Guidance in #w3develops-news &amp; PMRoK Wiki</td>
 <td align="left">Review provided info, ask questions, and discuss with your peers</td>
 </tr>
 <tr>
