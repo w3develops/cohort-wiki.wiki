@@ -15,8 +15,8 @@
 <tr>
 <td align="left">-1 &amp; 0</td>
 <td align="left">PM</td>
-<td align="left">Slack invitation email</td>
-<td align="left">Read, click on link, and follow instructions to activate Slack account</td>
+<td align="left">Discord invitation email</td>
+<td align="left">Read, click on link, and follow instructions to activate Discord account</td>
 </tr>
 <tr>
 <td align="left"></td>
@@ -39,8 +39,8 @@
 <tr>
 <td align="left">1</td>
 <td align="left">Team</td>
-<td align="left">Slack invitation email</td>
-<td align="left">Read, click on link, and follow instructions to activate Slack account</td>
+<td align="left">Discord invitation email</td>
+<td align="left">Read, click on link, and follow instructions to activate Discord account</td>
 </tr>
 <tr>
 <td align="left"></td>
@@ -57,8 +57,8 @@
 <tr>
 <td align="left"></td>
 <td align="left">All</td>
-<td align="left">Team channel notification in Slack</td>
-<td align="left">Follow instructions provided to join your teams Slack channel</td>
+<td align="left">Team channel notification in Discord</td>
+<td align="left">Follow instructions provided to join your teams Discord channel</td>
 </tr>
 <tr>
 <td align="left"></td>
