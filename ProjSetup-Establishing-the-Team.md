@@ -46,8 +46,6 @@ Here's an example:
 ![](https://raw.githubusercontent.com/Chingu-cohorts/voyage-wiki/development/images/Example%20Task%20Board.png)
 ## Additional Resources
 
-## Additional Resources
-
   *  [GitHub Projects](https://help.github.com/articles/about-project-boards/)
   *  [Trello](https://www.trello.com/)  
   *  [Waffle](https://www.waffle.io/)
