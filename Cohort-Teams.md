@@ -1,0 +1,2 @@
+<p>If you are unsure as to which team you are on please consult the following. For each team this includes the Github id's of the team members, their timezones, skill sets, and goals, as well as the tier for each team.</p>
+<p><a href="#" rel="nofollow">Voyage 4 - February to April, 2018</a> Add link to google doc on the 5th</p>
