@@ -24,7 +24,6 @@ Some examples include:
   * [Review-Team-Charter](https://github.com/gregorbj/VisionEval/wiki/Review-Team-Charter)
 
 ### Identify two times a week when all team members are available
-.
 
 Successful teams communicate with one another not just via Discord, but also in realtime in Team Standup (i.e. Scrum) meetings. These are short meetings (<30 minutes) where each team member answers these questions:
 
