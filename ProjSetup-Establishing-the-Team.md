@@ -1,6 +1,6 @@
 ## Starting Your Project
 
-The hardest part of any project is getting started. Over several W3Develops Voyages some common activities of successful teams have been identified that should help you to kick off your project.
+The hardest part of any project is getting started. Over several W3Develops Cohorts some common activities of successful teams have been identified that should help you to kick off your project.
 ### Building & Maintaining Momentum
 
 Successful teams build momentum in the first week and unlock the opportunity to continue. Teams that don't gain momentum in the first week almost always fail. We spend a lot of time organizing teams to make them as robust as possible, but you and your team-mates are responsible for coming together to build the momentum necessary to complete a project.
@@ -25,10 +25,9 @@ Some examples include:
   * [Review-Team-Charter](https://github.com/gregorbj/VisionEval/wiki/Review-Team-Charter)
 
 ### Identify two times a week when all team members are available
+.
 
-Note: We will have a [meeting coordinator bot](https://meekan.com/) in Voyage to help teams to schedule meetings.
-
-Successful teams communicate with one another not just via Slack, but also in realtime in Team Standup (i.e. Scrum) meetings. These are short meetings (<30 minutes) where each team member answers these questions:
+Successful teams communicate with one another not just via Discord, but also in realtime in Team Standup (i.e. Scrum) meetings. These are short meetings (<30 minutes) where each team member answers these questions:
 
  1.   What have I done since the last Scrum meeting?
  2.   What will I do between now and the next meeting?
@@ -43,15 +42,9 @@ Many good tools exist for this including GitHub Projects, Trello, and Waffle.io 
 
 Updates to the backlog of work items should be performed during your weekly meetings. All team members share ownership of the items in the backlog. Just as no single team member owns a specific section of the codebase no single team member owns the backlog. Everyone should work to keep the backlog accurate and up to date. However, performing the update during team meetings helps to ensure that everyone understands the changes and that change isn't introduced in a vacuum.
 
-Here are a few examples:
-
- *   [Toucans example on Github Projects](https://github.com/chingu-voyage3/toucans-06/projects/1)
- *   [Bears example on Trello](https://trello.com/b/91AF3Eh9/chingu-project-example)
-
-![](https://raw.githubusercontent.com/Chingu-cohorts/voyage-wiki/development/images/Example%20Task%20Board.png)
 ## Additional Resources
 
-  *  [A Short Introduction to the Scrum Methodology](https://medium.com/chingu/a-short-introduction-to-the-scrum-methodology-7a23431b9f17)
   *  [GitHub Projects](https://help.github.com/articles/about-project-boards/)
-  *  [Trello](https://www.trello.com/)  *  Waffle.io
+  *  [Trello](https://www.trello.com/)  
+  *  [Waffle](https://www.waffle.io/)
   *  [ZenHub](https://www.zenhub.com/)
