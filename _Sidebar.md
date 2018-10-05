@@ -17,9 +17,9 @@
 
 <hr><details>
 <summary>Project Setup</summary>
-<a href="https://github.com/w3develops/cohort-wiki/wiki/ProjSetup-Your-Obligations">Understanding Your Oligations</a>
+<a href="https://github.com/w3develops/cohort-wiki/wiki/ProjSetup-Your-Obligations">Understanding Your Obligations</a>
 <br> <a href="https://github.com/w3develops/cohort-wiki/wiki/ProjSetup-Establishing-the-Team">Establishing the Team</a>
-<br> <a href="https://github.com/w3develops/cohort-wiki/wiki/ProjSetup-Git-Workflow">Setting Up Your Git Worlkflow</a>
+<br> <a href="https://github.com/w3develops/cohort-wiki/wiki/ProjSetup-Git-Workflow">Setting Up Your Git Workflow</a>
 <br> <a href="https://github.com/w3develops/cohort-wiki/wiki/ProjSetup-Project-Definition">Defining Your Project</a>
 </details>
 
