@@ -45,6 +45,7 @@ Here's an example:
 ![](https://raw.githubusercontent.com/Chingu-cohorts/voyage-wiki/development/images/Example%20Task%20Board.png)
 ## Additional Resources
 
+ *  [A Short Introduction to the Scrum Methodology](https://medium.com/@jondevops/a-short-introduction-to-the-scrum-methodology-463a5a302d2c)
   *  [GitHub Projects](https://help.github.com/articles/about-project-boards/)
   *  [Trello](https://www.trello.com/)  
   *  [Waffle](https://www.waffle.io/)
