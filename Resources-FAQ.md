@@ -3,7 +3,7 @@
 
 We love finding and fixing errors and omissions! We also love hearing your ideas for how to improve this wiki to help make it more relevant not just for you, but for future W3Develops Cohort members.
 
-To report an issue or to request a new topic open an issue in the [Voyage Wiki Issue Log](https://github.com/w3develops/cohort-wiki/issues). Be sure to describe what's needs correction or your topic suggestions in as much detail as possible.
+To report an issue or to request a new topic open an issue in the [Cohort Wiki Issue Log](https://github.com/w3develops/cohort-wiki/issues). Be sure to describe what's needs correction or your topic suggestions in as much detail as possible.
 
 
 ## Cohort
@@ -20,7 +20,7 @@ The Cohort Wiki, which you are currently reading (congratulations!) is maintaine
 
    *  [W3Develops publication on Medium](https://medium.com/w3develops)
 
-The W3Develops publication on Medium contains information related to the current Cohort and is relevant to all participants. You'll receive links to these articles in emails and in the `#chingu-news` channel in Discord.
+The W3Develops publication on Medium contains information related to the current Cohort and is relevant to all participants. You'll receive links to these articles in emails and in the `#w3develops-news` channel in Discord.
 
   *  email
 
