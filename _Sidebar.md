@@ -24,14 +24,14 @@
 </details>
 
 <hr><details>
-<summary>Project Setup</summary>
+<summary>Development Sprints</summary>
 <a href="https://github.com/w3develops/cohort-wiki/wiki/Sprints-Project-Readme">Creating a Readme</a>
 <br> <a href="https://github.com/w3develops/cohort-wiki/wiki/Sprints-PairProgramming">Pair Programming</a>
 <br> <a href="https://github.com/w3develops/cohort-wiki/wiki/Sprints-Issue-Tracking">Tracking Issues</a>
 </details>
 
 <hr><details>
-<summary>About Cohorts</summary>
+<summary>Project Closure</summary>
 TBD
 </details>
 
