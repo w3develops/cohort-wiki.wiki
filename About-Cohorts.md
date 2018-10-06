@@ -39,4 +39,4 @@
 </tr>
 </tbody>
 </table>
-<p>For more details and examples check out <a href="https://medium.com/@jondevops/chapter-1-team-projects-lineup-6660da7d8cea" rel="nofollow">W3Develops Cohorts Team Projects Lineup</a>
+<p>For more details and examples check out <a href="https://medium.com/w3develops/chapter-1-team-projects-lineup-d747f0702ff?source=collection_home---5------5---------------------" rel="nofollow">W3Develops Cohorts Team Projects Lineup</a>
