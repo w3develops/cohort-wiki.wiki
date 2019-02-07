@@ -1,1 +1,1 @@
-<p>If you are unsure as to which team you are on please consult the google doc mailed t you on the 5th. For each team this includes the Github id's of the team members, their timezones, skill sets, and goals, as well as the tier for each team.</p>
+<p>If you are unsure as to which team you are on please consult the google doc mailed to you on the 5th. For each team this includes the GitHub id's of the team members, their timezones, skill sets, and goals, as well as the tier for each team.</p>
